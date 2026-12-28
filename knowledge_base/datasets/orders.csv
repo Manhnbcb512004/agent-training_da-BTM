@@ -1,0 +1,9 @@
+order_id,customer_id,order_date,channel,status
+O100,C01,2025-01-05,Web,Paid
+O101,C02,2025-01-10,Store,Paid
+O102,C01,2025-02-05,Web,Paid
+O103,C03,2025-02-20,Web,Paid
+O104,C04,2025-01-25,Marketplace,Cancelled
+O105,C02,2025-02-12,Store,Paid
+O106,C04,2025-03-01,Marketplace,Paid
+O107,C01,2025-03-12,Web,Paid

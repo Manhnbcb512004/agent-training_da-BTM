@@ -1,0 +1,189 @@
+tracks:
+  - id: sql
+    name: "SQL"
+    skill_id: sql
+    modules:
+      - id: sql_01
+        name: "SQL fundamentals review"
+        learning_objectives: ["Ôn SELECT, lọc, sắp xếp và tổng hợp dữ liệu."]
+        prerequisites: []
+        competency_level: intermediate
+        expected_outcomes: ["Viết truy vấn đọc và tổng hợp dữ liệu có cấu trúc."]
+      - id: sql_02
+        name: "Data types and data manipulation"
+        learning_objectives: ["Chọn kiểu dữ liệu và thao tác dữ liệu phù hợp."]
+        prerequisites: [sql_01]
+        competency_level: intermediate
+        expected_outcomes: ["Diễn giải kiểu dữ liệu và dùng lệnh biến đổi dữ liệu phù hợp."]
+      - id: sql_03
+        name: "Joins and subqueries"
+        learning_objectives: ["Kết hợp bảng và xây dựng truy vấn con."]
+        prerequisites: [sql_01]
+        competency_level: intermediate
+        expected_outcomes: ["Chọn kiểu join phù hợp và giải thích ảnh hưởng đến kết quả."]
+      - id: sql_04
+        name: "Common Table Expressions"
+        learning_objectives: ["Tổ chức truy vấn nhiều bước bằng CTE."]
+        prerequisites: [sql_03]
+        competency_level: intermediate
+        expected_outcomes: ["Viết truy vấn nhiều bước dễ đọc bằng CTE."]
+      - id: sql_05
+        name: "Window Functions"
+        learning_objectives: ["Tính toán trên tập hàng liên quan mà vẫn giữ chi tiết hàng."]
+        prerequisites: [sql_03]
+        competency_level: advanced
+        expected_outcomes: ["Dùng partition, ordering và window frame cho bài toán phân tích."]
+      - id: sql_06
+        name: "Data cleaning and data quality"
+        learning_objectives: ["Phát hiện và xử lý vấn đề chất lượng dữ liệu bằng SQL."]
+        prerequisites: [sql_02, sql_03]
+        competency_level: intermediate
+        expected_outcomes: ["Xây dựng kiểm tra và quy tắc làm sạch dữ liệu có giải thích."]
+      - id: sql_07
+        name: "Analytical SQL"
+        learning_objectives: ["Chuyển câu hỏi nghiệp vụ thành phép phân tích SQL."]
+        prerequisites: [sql_04, sql_05, sql_06]
+        competency_level: advanced
+        expected_outcomes: ["Tạo chỉ số và phân tích theo nhóm, thời gian hoặc phân khúc."]
+      - id: sql_08
+        name: "Query optimization"
+        learning_objectives: ["Phân tích và cải thiện hiệu năng truy vấn theo ngữ cảnh hệ quản trị."]
+        prerequisites: [sql_07]
+        competency_level: advanced
+        expected_outcomes: ["Nhận diện điểm nghẽn và giải thích phương án tối ưu có căn cứ."]
+      - id: sql_09
+        name: "Business analytics case studies"
+        learning_objectives: ["Giải quyết case phân tích nghiệp vụ bằng SQL."]
+        prerequisites: [sql_07]
+        competency_level: professional
+        expected_outcomes: ["Trình bày truy vấn, giả định, kiểm tra chất lượng và kết luận nghiệp vụ."]
+
+  - id: python
+    name: "Python for Data Analytics"
+    skill_id: python
+    modules:
+      - id: python_01
+        name: "Python fundamentals review"
+        learning_objectives: ["Ôn cú pháp, biến, điều khiển luồng và biểu thức cơ bản."]
+        prerequisites: []
+        competency_level: intermediate
+        expected_outcomes: ["Đọc và viết chương trình Python nền tảng cho tác vụ phân tích."]
+      - id: python_02
+        name: "Data structures and functions"
+        learning_objectives: ["Tổ chức dữ liệu và đóng gói logic bằng hàm."]
+        prerequisites: [python_01]
+        competency_level: intermediate
+        expected_outcomes: ["Chọn cấu trúc dữ liệu và viết hàm có đầu vào, đầu ra rõ ràng."]
+      - id: python_03
+        name: "NumPy"
+        learning_objectives: ["Thao tác mảng số và phép toán vector hóa."]
+        prerequisites: [python_02]
+        competency_level: intermediate
+        expected_outcomes: ["Dùng array và phép toán NumPy cho dữ liệu số cơ bản."]
+      - id: python_04
+        name: "Pandas"
+        learning_objectives: ["Đọc, chọn lọc, biến đổi và tổng hợp dữ liệu dạng bảng."]
+        prerequisites: [python_02, python_03]
+        competency_level: intermediate
+        expected_outcomes: ["Thực hiện thao tác DataFrame phổ biến và giải thích kết quả."]
+      - id: python_05
+        name: "Data cleaning"
+        learning_objectives: ["Phát hiện và xử lý dữ liệu thiếu, trùng lặp và không nhất quán."]
+        prerequisites: [python_04]
+        competency_level: intermediate
+        expected_outcomes: ["Tạo quy trình làm sạch có kiểm tra trước và sau biến đổi."]
+      - id: python_06
+        name: "Exploratory Data Analysis"
+        learning_objectives: ["Khám phá phân phối, quan hệ và bất thường trong dữ liệu."]
+        prerequisites: [python_04, python_05]
+        competency_level: advanced
+        expected_outcomes: ["Tóm tắt phát hiện EDA và nêu giới hạn của dữ liệu."]
+      - id: python_07
+        name: "Data visualization"
+        learning_objectives: ["Chọn biểu đồ phù hợp câu hỏi và kiểu dữ liệu."]
+        prerequisites: [python_06]
+        competency_level: intermediate
+        expected_outcomes: ["Tạo biểu đồ rõ ràng và diễn giải thông điệp chính."]
+      - id: python_08
+        name: "Reusable analysis workflows"
+        learning_objectives: ["Tổ chức phân tích thành quy trình có thể lặp lại."]
+        prerequisites: [python_05, python_06, python_07]
+        competency_level: advanced
+        expected_outcomes: ["Tách bước xử lý và phân tích thành code dễ bảo trì."]
+      - id: python_09
+        name: "Business analytics case studies"
+        learning_objectives: ["Giải quyết case phân tích nghiệp vụ bằng Python."]
+        prerequisites: [python_08]
+        competency_level: professional
+        expected_outcomes: ["Tạo phân tích có thể giải thích, tái sử dụng và liên hệ quyết định nghiệp vụ."]
+
+  - id: power_bi
+    name: "Power BI"
+    skill_id: power_bi
+    modules:
+      - id: pbi_01
+        name: "Power BI fundamentals"
+        learning_objectives: ["Hiểu quy trình và thành phần cơ bản của Power BI."]
+        prerequisites: []
+        competency_level: intermediate
+        expected_outcomes: ["Mô tả luồng từ dữ liệu đến báo cáo và phân biệt các thành phần chính."]
+      - id: pbi_02
+        name: "Data connection"
+        learning_objectives: ["Kết nối nguồn dữ liệu và nhận biết lựa chọn nạp dữ liệu."]
+        prerequisites: [pbi_01]
+        competency_level: intermediate
+        expected_outcomes: ["Thiết lập kết nối phù hợp với tình huống đã cho."]
+      - id: pbi_03
+        name: "Power Query"
+        learning_objectives: ["Biến đổi dữ liệu trong Power Query theo các bước rõ ràng."]
+        prerequisites: [pbi_02]
+        competency_level: intermediate
+        expected_outcomes: ["Tạo chuỗi bước biến đổi và kiểm tra kết quả nạp."]
+      - id: pbi_04
+        name: "Data modeling"
+        learning_objectives: ["Thiết kế quan hệ và mô hình dữ liệu phục vụ phân tích."]
+        prerequisites: [pbi_03]
+        competency_level: advanced
+        expected_outcomes: ["Giải thích lựa chọn quan hệ và hướng lọc cơ bản."]
+      - id: pbi_05
+        name: "Star Schema"
+        learning_objectives: ["Phân biệt fact và dimension, xây dựng Star Schema."]
+        prerequisites: [pbi_04]
+        competency_level: advanced
+        expected_outcomes: ["Thiết kế mô hình fact/dimension cho tình huống nghiệp vụ."]
+      - id: pbi_06
+        name: "DAX fundamentals"
+        learning_objectives: ["Viết measure DAX nền tảng cho chỉ số nghiệp vụ."]
+        prerequisites: [pbi_05]
+        competency_level: intermediate
+        expected_outcomes: ["Tạo measure cơ bản và phân biệt measure với calculated column."]
+      - id: pbi_07
+        name: "Filter context"
+        learning_objectives: ["Giải thích cách filter context ảnh hưởng đến measure."]
+        prerequisites: [pbi_06]
+        competency_level: advanced
+        expected_outcomes: ["Phân tích kết quả measure trong các ngữ cảnh lọc khác nhau."]
+      - id: pbi_08
+        name: "Time intelligence"
+        learning_objectives: ["Tính toán chỉ số theo thời gian với mô hình ngày phù hợp."]
+        prerequisites: [pbi_07]
+        competency_level: advanced
+        expected_outcomes: ["Tạo và giải thích phép so sánh thời gian theo giả định rõ ràng."]
+      - id: pbi_09
+        name: "Dashboard design"
+        learning_objectives: ["Thiết kế dashboard hỗ trợ câu hỏi và quyết định nghiệp vụ."]
+        prerequisites: [pbi_04, pbi_06]
+        competency_level: advanced
+        expected_outcomes: ["Sắp xếp visual, bộ lọc và tương tác theo mục tiêu người dùng."]
+      - id: pbi_10
+        name: "Business storytelling"
+        learning_objectives: ["Truyền đạt phát hiện, bối cảnh và hành động qua báo cáo."]
+        prerequisites: [pbi_08, pbi_09]
+        competency_level: professional
+        expected_outcomes: ["Trình bày câu chuyện dữ liệu có căn cứ và khuyến nghị rõ ràng."]
+
+cross_domain:
+  policy: "Các track độc lập; người học không cần hoàn tất tất cả track theo một thứ tự cố định."
+  examples:
+    - "Kết hợp SQL và Python để chuẩn bị, kiểm tra và phân tích dữ liệu."
+    - "Kết hợp mô hình dữ liệu và chỉ số phân tích với Power BI để trình bày kết quả."

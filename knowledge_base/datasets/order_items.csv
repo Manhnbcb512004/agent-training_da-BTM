@@ -1,0 +1,9 @@
+order_id,line_id,product_id,quantity,unit_price,discount_per_unit,unit_cost
+O100,1,P1,2,50,0,30
+O101,1,P1,1,60,5,32
+O102,1,P2,2,20,0,8
+O103,1,P1,1,55,0,32
+O104,1,P2,10,15,0,7
+O105,1,P1,2,58,3,32
+O106,1,P2,4,18,0,8
+O107,1,P1,1,62,0,32
