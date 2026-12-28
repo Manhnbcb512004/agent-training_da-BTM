@@ -1,0 +1,211 @@
+version: "1.0"
+modules:
+  - id: py_01
+    knowledge_reference: concepts/modules/py_01.md
+    name: "Python Fundamentals"
+    description: "Ôn cú pháp và luồng điều khiển phục vụ phân tích."
+    difficulty_level: intermediate
+    prerequisites: []
+    learning_objectives:
+      - "Viết hàm có đầu vào và đầu ra rõ ràng."
+      - "Xử lý ngoại lệ dự kiến."
+    key_concepts:
+      - "Variables"
+      - "data types"
+      - "operators"
+      - "conditions"
+      - "loops"
+      - "functions"
+      - "modules"
+      - "exceptions"
+    practical_applications:
+      - "Phân tích doanh số từ danh sách giao dịch."
+    expected_competency: "Tạo script nhỏ có logic, hàm và xử lý lỗi cơ bản."
+    assessment_method: "Phân tích doanh số từ danh sách giao dịch."
+  - id: py_02
+    knowledge_reference: concepts/modules/py_02.md
+    name: "Data Structures"
+    description: "Chọn cấu trúc dữ liệu phù hợp và thao tác hiệu quả."
+    difficulty_level: intermediate
+    prerequisites: [py_01]
+    learning_objectives:
+      - "So sánh đặc tính các cấu trúc."
+      - "Chọn biểu diễn phù hợp với thao tác cần làm."
+    key_concepts:
+      - "Lists"
+      - "tuples"
+      - "dictionaries"
+      - "sets"
+      - "comprehensions"
+      - "selection criteria"
+    practical_applications:
+      - "Tổng hợp sản phẩm theo mã bằng dictionary."
+    expected_competency: "Dùng cấu trúc dữ liệu rõ ràng, tránh lạm dụng comprehension."
+    assessment_method: "Tổng hợp sản phẩm theo mã bằng dictionary."
+  - id: py_03
+    knowledge_reference: concepts/modules/py_03.md
+    name: "NumPy"
+    description: "Tính toán mảng số theo hướng vector hóa."
+    difficulty_level: intermediate
+    prerequisites: [py_02]
+    learning_objectives:
+      - "Giải thích shape và broadcasting."
+      - "Tính thống kê cơ bản trên mảng."
+    key_concepts:
+      - "Arrays"
+      - "operations"
+      - "indexing"
+      - "slicing"
+      - "broadcasting"
+      - "statistics"
+    practical_applications:
+      - "Tính giá trị sau giảm giá cho các mảng sản phẩm."
+    expected_competency: "Dự đoán shape và kết quả phép toán mảng."
+    assessment_method: "Tính giá trị sau giảm giá cho các mảng sản phẩm."
+  - id: py_04
+    knowledge_reference: concepts/modules/py_04.md
+    name: "Pandas Fundamentals"
+    description: "Khám phá và thao tác dữ liệu dạng bảng."
+    difficulty_level: intermediate
+    prerequisites: [py_02, py_03]
+    learning_objectives:
+      - "Kiểm tra schema và chất lượng sau khi đọc."
+      - "Lọc, sắp xếp, tổng hợp theo nhóm."
+    key_concepts:
+      - "Series"
+      - "DataFrame"
+      - "file reading"
+      - "inspection"
+      - "selection"
+      - "filtering"
+      - "sorting"
+      - "GroupBy"
+    practical_applications:
+      - "Tổng hợp doanh thu theo kênh và tháng."
+    expected_competency: "Viết chuỗi thao tác DataFrame có thể giải thích."
+    assessment_method: "Tổng hợp doanh thu theo kênh và tháng."
+  - id: py_05
+    knowledge_reference: concepts/modules/py_05.md
+    name: "Data Cleaning"
+    description: "Làm sạch dữ liệu và kiểm tra quy tắc nghiệp vụ."
+    difficulty_level: intermediate
+    prerequisites: [py_04]
+    learning_objectives:
+      - "Phân biệt sửa dữ liệu với loại bỏ dữ liệu."
+      - "Tạo kiểm tra trước/sau biến đổi."
+    key_concepts:
+      - "Missing values"
+      - "duplicates"
+      - "types"
+      - "strings"
+      - "dates"
+      - "outliers"
+      - "validation"
+    practical_applications:
+      - "Chuẩn hóa bảng đơn hàng nhỏ."
+    expected_competency: "Ghi rõ quyết định xử lý và ảnh hưởng lên số hàng."
+    assessment_method: "Chuẩn hóa bảng đơn hàng nhỏ."
+  - id: py_06
+    knowledge_reference: concepts/modules/py_06.md
+    name: "Data Transformation"
+    description: "Kết hợp và định hình lại dữ liệu cho phân tích."
+    difficulty_level: advanced
+    prerequisites: [py_04, py_05]
+    learning_objectives:
+      - "Chọn phép kết hợp theo khóa và grain."
+      - "Phân biệt apply và transform khi thích hợp."
+    key_concepts:
+      - "Merge"
+      - "join"
+      - "concat"
+      - "pivot"
+      - "melt"
+      - "apply"
+      - "transform"
+      - "aggregation"
+    practical_applications:
+      - "Tạo bảng phân tích khách hàng và đơn hàng."
+    expected_competency: "Kết hợp dữ liệu và kiểm tra cardinality, missing matches."
+    assessment_method: "Tạo bảng phân tích khách hàng và đơn hàng."
+  - id: py_07
+    knowledge_reference: concepts/modules/py_07.md
+    name: "Exploratory Data Analysis"
+    description: "Khám phá phân phối, quan hệ và xu hướng dữ liệu."
+    difficulty_level: advanced
+    prerequisites: [py_05, py_06]
+    learning_objectives:
+      - "Tạo câu hỏi khám phá trước khi kết luận."
+      - "Phân biệt tương quan và quan hệ nhân quả."
+    key_concepts:
+      - "Descriptive statistics"
+      - "distribution"
+      - "correlation"
+      - "segmentation"
+      - "trends"
+      - "outliers"
+      - "interpretation"
+    practical_applications:
+      - "Khám phá doanh số theo thời gian và phân khúc."
+    expected_competency: "Tổng hợp phát hiện, caveat và kiểm tra giả thuyết."
+    assessment_method: "Khám phá doanh số theo thời gian và phân khúc."
+  - id: py_08
+    knowledge_reference: concepts/modules/py_08.md
+    name: "Data Visualization"
+    description: "Chọn biểu đồ để truyền tải bằng chứng và thông điệp."
+    difficulty_level: advanced
+    prerequisites: [py_07]
+    learning_objectives:
+      - "Chọn biểu đồ theo câu hỏi và loại dữ liệu."
+      - "Gắn nhãn, đơn vị và ngữ cảnh."
+    key_concepts:
+      - "Matplotlib"
+      - "Seaborn"
+      - "chart selection"
+      - "visual principles"
+      - "dashboard-ready outputs"
+      - "communication"
+    practical_applications:
+      - "Trình bày xu hướng doanh số và phân phối đơn hàng."
+    expected_competency: "Tạo visual dễ đọc, không gây hiểu nhầm."
+    assessment_method: "Trình bày xu hướng doanh số và phân phối đơn hàng."
+  - id: py_09
+    knowledge_reference: concepts/modules/py_09.md
+    name: "Reusable Analytics Workflows"
+    description: "Tổ chức phân tích có thể lặp lại và kiểm tra."
+    difficulty_level: advanced
+    prerequisites: [py_05, py_06, py_07]
+    learning_objectives:
+      - "Tách bước xử lý và cấu hình."
+      - "Viết kiểm tra cho logic quan trọng."
+    key_concepts:
+      - "Modular code"
+      - "functions"
+      - "files"
+      - "pipelines"
+      - "logging"
+      - "reproducibility"
+      - "basic testing"
+    practical_applications:
+      - "Refactor notebook thành pipeline đơn giản."
+    expected_competency: "Tái chạy quy trình với đầu vào xác định, lỗi có thông tin."
+    assessment_method: "Refactor notebook thành pipeline đơn giản."
+  - id: py_10
+    knowledge_reference: concepts/modules/py_10.md
+    name: "Python Analytics Projects"
+    description: "Hoàn thiện phân tích nghiệp vụ bằng Python."
+    difficulty_level: professional
+    prerequisites: [py_08, py_09]
+    learning_objectives:
+      - "Thiết kế phân tích theo câu hỏi và dữ liệu."
+      - "Bàn giao kết quả có giới hạn và khuyến nghị."
+    key_concepts:
+      - "Sales"
+      - "customer behavior"
+      - "marketing"
+      - "product"
+      - "segmentation"
+      - "automated reporting"
+    practical_applications:
+      - "Project review theo rubric chung."
+    expected_competency: "Tạo quy trình tái lập và truyền đạt kết quả."
+    assessment_method: "Project review theo rubric chung."

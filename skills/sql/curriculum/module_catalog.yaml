@@ -1,0 +1,221 @@
+version: "1.0"
+modules:
+  - id: sql_01
+    knowledge_reference: concepts/modules/sql_01.md
+    name: "SQL Fundamentals"
+    description: "Ôn mô hình quan hệ và truy vấn chọn lọc dữ liệu."
+    difficulty_level: intermediate
+    prerequisites: []
+    learning_objectives:
+      - "Đọc schema và xác định grain, khóa."
+      - "Viết truy vấn lọc, sắp xếp và giới hạn kết quả."
+    key_concepts:
+      - "Relational database"
+      - "table, row, column"
+      - "primary key"
+      - "foreign key"
+      - "SELECT"
+      - "WHERE"
+      - "ORDER BY"
+      - "DISTINCT"
+      - "LIMIT"
+    practical_applications:
+      - "Thực hành truy vấn trên schema bán hàng nhỏ."
+    expected_competency: "Truy vấn đúng tập hàng và giải thích khóa, grain."
+    assessment_method: "Thực hành truy vấn trên schema bán hàng nhỏ."
+  - id: sql_02
+    knowledge_reference: concepts/modules/sql_02.md
+    name: "Data Manipulation"
+    description: "Thao tác dữ liệu có kiểm soát và xử lý kiểu, NULL."
+    difficulty_level: intermediate
+    prerequisites: [sql_01]
+    learning_objectives:
+      - "Phân biệt NULL với giá trị rỗng hoặc 0."
+      - "Dự đoán tác động của thao tác ghi trước khi chạy."
+    key_concepts:
+      - "INSERT"
+      - "UPDATE"
+      - "DELETE"
+      - "NULL"
+      - "CASE WHEN"
+      - "data types"
+      - "CAST"
+    practical_applications:
+      - "Review truy vấn làm sạch và thao tác dữ liệu."
+    expected_competency: "Chọn chuyển đổi kiểu và điều kiện NULL đúng; nhận diện rủi ro DML."
+    assessment_method: "Review truy vấn làm sạch và thao tác dữ liệu."
+  - id: sql_03
+    knowledge_reference: concepts/modules/sql_03.md
+    name: "Aggregation"
+    description: "Tổng hợp dữ liệu ở đúng grain."
+    difficulty_level: intermediate
+    prerequisites: [sql_01]
+    learning_objectives:
+      - "Tính chỉ số theo nhóm."
+      - "Phân biệt lọc hàng trước và sau tổng hợp."
+    key_concepts:
+      - "COUNT"
+      - "SUM"
+      - "AVG"
+      - "MIN"
+      - "MAX"
+      - "GROUP BY"
+      - "HAVING"
+      - "aggregation logic"
+    practical_applications:
+      - "Giải bài toán doanh thu theo tháng và danh mục."
+    expected_competency: "Tạo metric có grain và mẫu số rõ ràng."
+    assessment_method: "Giải bài toán doanh thu theo tháng và danh mục."
+  - id: sql_04
+    knowledge_reference: concepts/modules/sql_04.md
+    name: "Joins"
+    description: "Kết hợp quan hệ và kiểm soát cardinality."
+    difficulty_level: intermediate
+    prerequisites: [sql_01, sql_03]
+    learning_objectives:
+      - "Chọn join theo câu hỏi và độ bao phủ mong muốn."
+      - "Chẩn đoán nhân bản hàng sau join."
+    key_concepts:
+      - "INNER"
+      - "LEFT"
+      - "RIGHT"
+      - "FULL OUTER"
+      - "CROSS"
+      - "self join"
+      - "cardinality"
+      - "duplicates"
+      - "NULL"
+    practical_applications:
+      - "Kiểm tra join bằng count và khóa duy nhất."
+    expected_competency: "Giải thích cardinality, unmatched rows và tác động lên aggregate."
+    assessment_method: "Kiểm tra join bằng count và khóa duy nhất."
+  - id: sql_05
+    knowledge_reference: concepts/modules/sql_05.md
+    name: "Subqueries and CTEs"
+    description: "Chia truy vấn nhiều bước thành cấu trúc dễ hiểu."
+    difficulty_level: intermediate
+    prerequisites: [sql_03, sql_04]
+    learning_objectives:
+      - "Chọn subquery, EXISTS hoặc CTE phù hợp."
+      - "Mô tả điều kiện dừng của recursive CTE."
+    key_concepts:
+      - "Scalar and correlated subqueries"
+      - "EXISTS"
+      - "NOT EXISTS"
+      - "CTE"
+      - "multiple CTEs"
+      - "recursive CTE concepts"
+    practical_applications:
+      - "Tìm khách hàng có/không có giao dịch và phân tầng doanh thu."
+    expected_competency: "Tạo pipeline truy vấn nhiều bước với grain rõ ràng."
+    assessment_method: "Tìm khách hàng có/không có giao dịch và phân tầng doanh thu."
+  - id: sql_06
+    knowledge_reference: concepts/modules/sql_06.md
+    name: "Window Functions"
+    description: "Tính toán trên cửa sổ hàng mà không gộp mất chi tiết."
+    difficulty_level: advanced
+    prerequisites: [sql_03, sql_04]
+    learning_objectives:
+      - "Phân biệt window với GROUP BY."
+      - "Chọn partition, ordering và frame."
+    key_concepts:
+      - "OVER"
+      - "PARTITION BY"
+      - "ORDER BY"
+      - "ROW_NUMBER"
+      - "RANK"
+      - "DENSE_RANK"
+      - "LAG"
+      - "LEAD"
+      - "FIRST_VALUE"
+      - "LAST_VALUE"
+      - "running totals"
+      - "moving averages"
+    practical_applications:
+      - "Review tie handling và frame mặc định."
+    expected_competency: "Tạo ranking, so sánh kỳ trước và metric lũy kế đúng."
+    assessment_method: "Review tie handling và frame mặc định."
+  - id: sql_07
+    knowledge_reference: concepts/modules/sql_07.md
+    name: "Analytical SQL"
+    description: "Chuyển câu hỏi kinh doanh thành phép phân tích SQL."
+    difficulty_level: advanced
+    prerequisites: [sql_05, sql_06]
+    learning_objectives:
+      - "Định nghĩa population, denominator và thời gian."
+      - "Tính chỉ số phân tích có thể diễn giải."
+    key_concepts:
+      - "Customer segmentation"
+      - "sales"
+      - "cohort"
+      - "retention"
+      - "funnel"
+      - "revenue"
+      - "YoY"
+      - "MoM"
+      - "rolling metrics"
+    practical_applications:
+      - "Xây truy vấn cohort hoặc funnel từ bảng giao dịch."
+    expected_competency: "Tạo phân tích nhất quán, kiểm tra được và nêu giả định."
+    assessment_method: "Xây truy vấn cohort hoặc funnel từ bảng giao dịch."
+  - id: sql_08
+    knowledge_reference: concepts/modules/sql_08.md
+    name: "Data Quality"
+    description: "Đánh giá tính đầy đủ, hợp lệ và grain của dữ liệu."
+    difficulty_level: advanced
+    prerequisites: [sql_02, sql_03, sql_04]
+    learning_objectives:
+      - "Thiết kế kiểm tra chất lượng theo quy tắc nghiệp vụ."
+      - "Phân biệt duplicate thật với nhiều dòng hợp lệ ở grain thấp hơn."
+    key_concepts:
+      - "Duplicates"
+      - "missing values"
+      - "consistency"
+      - "referential integrity"
+      - "validation"
+      - "granularity"
+      - "data grain"
+    practical_applications:
+      - "Viết bộ truy vấn kiểm tra dữ liệu bán hàng."
+    expected_competency: "Báo cáo lỗi dữ liệu cùng tác động và cách xử lý."
+    assessment_method: "Viết bộ truy vấn kiểm tra dữ liệu bán hàng."
+  - id: sql_09
+    knowledge_reference: concepts/modules/sql_09.md
+    name: "SQL Optimization"
+    description: "Đọc luồng thực thi và cải thiện truy vấn dựa trên bằng chứng."
+    difficulty_level: advanced
+    prerequisites: [sql_04, sql_05, sql_06]
+    learning_objectives:
+      - "Giải thích scan, filter, join và vai trò index ở mức khái niệm."
+      - "Đề xuất tối ưu và đo bằng query plan."
+    key_concepts:
+      - "Execution concepts"
+      - "indexes"
+      - "query plans"
+      - "filtering"
+      - "join optimization"
+      - "avoiding unnecessary calculations"
+      - "readability"
+    practical_applications:
+      - "So sánh hai cách viết tương đương."
+    expected_competency: "Biện minh thay đổi bằng kế hoạch/đo lường, không đoán."
+    assessment_method: "So sánh hai cách viết tương đương."
+  - id: sql_10
+    knowledge_reference: concepts/modules/sql_10.md
+    name: "SQL Analytics Projects"
+    description: "Hoàn thiện phân tích nghiệp vụ đầu-cuối bằng SQL."
+    difficulty_level: professional
+    prerequisites: [sql_07, sql_08]
+    learning_objectives:
+      - "Đặc tả câu hỏi, dataset, grain và metric."
+      - "Trình bày giới hạn và khuyến nghị."
+    key_concepts:
+      - "E-commerce sales"
+      - "retention"
+      - "revenue"
+      - "product performance"
+      - "customer lifetime value"
+    practical_applications:
+      - "Project review theo rubric chung."
+    expected_competency: "Bàn giao truy vấn tái lập được và kết luận nghiệp vụ."
+    assessment_method: "Project review theo rubric chung."

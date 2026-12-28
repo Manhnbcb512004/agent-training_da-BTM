@@ -1,0 +1,15 @@
+weights:
+  technical_correctness: 35
+  analytical_reasoning: 25
+  data_quality_and_edge_cases: 15
+  readability_and_reproducibility: 15
+  business_communication: 10
+scale:
+  not_yet_competent: "Sai logic cốt lõi hoặc chưa thể giải thích; cần prerequisite/remediation."
+  developing: "Có phần đúng nhưng thiếu kiểm tra, edge cases hoặc giải thích; cần hướng dẫn."
+  competent: "Đạt yêu cầu, đúng trên case đã nêu, kiểm tra cơ bản và giải thích được lựa chọn."
+  advanced: "Xử lý edge cases/trade-offs có căn cứ, tái lập tốt và insight rõ."
+skill_adaptations:
+  sql: "Chấm grain, join cardinality, NULL, query correctness và engine-specific caveats trong technical correctness/data quality."
+  python: "Chấm types, index/alignment, missing values, reproducibility và pipeline clarity."
+  power_bi: "Chấm model grain/relationships, measure vs column, DAX context, visual semantics; ghi rõ Service/license caveats."
