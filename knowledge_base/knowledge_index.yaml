@@ -339,3 +339,10 @@ documents:
     modules: []
     knowledge_level: foundational
     related_documents: [knowledge_base/datasets/customers.csv, knowledge_base/datasets/orders.csv, knowledge_base/datasets/order_items.csv, knowledge_base/datasets/products.csv, knowledge_base/datasets/marketing_spend.csv]
+  - id: program_curriculum_map
+    path: knowledge_base/program_curriculum_map.md
+    topics: ["full curriculum", "module routing", "functions", "SQL", "Python", "Power BI"]
+    skills: [sql, python, power_bi]
+    modules: []
+    knowledge_level: all
+    related_documents: [skills/sql/curriculum/module_catalog.yaml, skills/python/curriculum/module_catalog.yaml, skills/power_bi/curriculum/module_catalog.yaml]

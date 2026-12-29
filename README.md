@@ -32,6 +32,10 @@ Người học đã có kiến thức nền tảng hoặc ở mức intermediate
 ```text
 agent-training_da-BTM/
 ├── README.md
+├── .agents/
+│   └── skills/
+│       └── btm-data-analytics-training/
+│           └── SKILL.md
 ├── agent/
 │   ├── system_prompt.md
 │   ├── agent_config.yaml
@@ -50,6 +54,7 @@ agent-training_da-BTM/
 ```
 
 - `agent/`: danh tính, hướng dẫn vận hành, cấu hình và phương pháp dạy.
+- `.agents/skills/btm-data-analytics-training/`: entrypoint để Codex định tuyến tới curriculum SQL, Python và Power BI; gọi bằng `$btm-data-analytics-training`.
 - `configs/`: cấu hình hành trình học dùng chung.
 - `skills/`: vị trí dành cho năng lực chuyên môn SQL, Python và Power BI.
 - `tools/`: vị trí dành cho khả năng thực thi được Agent gọi.
@@ -57,6 +62,10 @@ agent-training_da-BTM/
 - `memory/`: tiến độ, sở thích và lịch sử học tập phù hợp.
 - `app/`: vị trí dành cho ứng dụng ở giai đoạn sau.
 - `tests/`: vị trí dành cho kiểm thử khi có chức năng.
+
+## Dùng trong Codex
+
+Mở folder dự án trong Codex rồi gọi `$btm-data-analytics-training` cùng yêu cầu học, luyện tập, review hoặc đánh giá. Skill điều phối tới tài liệu domain liên quan và bản đồ toàn chương trình trong `knowledge_base/program_curriculum_map.md`. Đây là skill dùng mô hình Codex hiện có; dự án chưa có runtime AI độc lập.
 
 ## Phân biệt các thành phần
 
