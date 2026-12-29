@@ -1,0 +1,348 @@
+version: "1.0"
+retrieval:
+  mode: "static file index"
+  rag_or_vector_database: not_implemented
+documents:
+  - id: sql_sql_01
+    path: skills/sql/concepts/modules/sql_01.md
+    topics: ["SQL Fundamentals", "module lesson"]
+    skills: [sql]
+    modules: [sql_01]
+    knowledge_level: foundational
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: sql_sql_02
+    path: skills/sql/concepts/modules/sql_02.md
+    topics: ["Data Manipulation", "module lesson"]
+    skills: [sql]
+    modules: [sql_02]
+    knowledge_level: foundational
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: sql_sql_03
+    path: skills/sql/concepts/modules/sql_03.md
+    topics: ["Aggregation", "module lesson"]
+    skills: [sql]
+    modules: [sql_03]
+    knowledge_level: foundational
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: sql_sql_04
+    path: skills/sql/concepts/modules/sql_04.md
+    topics: ["Joins", "module lesson"]
+    skills: [sql]
+    modules: [sql_04]
+    knowledge_level: intermediate
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: sql_sql_05
+    path: skills/sql/concepts/modules/sql_05.md
+    topics: ["Subqueries and CTEs", "module lesson"]
+    skills: [sql]
+    modules: [sql_05]
+    knowledge_level: intermediate
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: sql_sql_06
+    path: skills/sql/concepts/modules/sql_06.md
+    topics: ["Window Functions", "module lesson"]
+    skills: [sql]
+    modules: [sql_06]
+    knowledge_level: intermediate
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: sql_sql_07
+    path: skills/sql/concepts/modules/sql_07.md
+    topics: ["Analytical SQL", "module lesson"]
+    skills: [sql]
+    modules: [sql_07]
+    knowledge_level: intermediate
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: sql_sql_08
+    path: skills/sql/concepts/modules/sql_08.md
+    topics: ["Data Quality", "module lesson"]
+    skills: [sql]
+    modules: [sql_08]
+    knowledge_level: advanced
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: sql_sql_09
+    path: skills/sql/concepts/modules/sql_09.md
+    topics: ["SQL Optimization", "module lesson"]
+    skills: [sql]
+    modules: [sql_09]
+    knowledge_level: advanced
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: sql_sql_10
+    path: skills/sql/concepts/modules/sql_10.md
+    topics: ["SQL Analytics Projects", "module lesson"]
+    skills: [sql]
+    modules: [sql_10]
+    knowledge_level: professional
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: python_py_01
+    path: skills/python/concepts/modules/py_01.md
+    topics: ["Python Fundamentals", "module lesson"]
+    skills: [python]
+    modules: [py_01]
+    knowledge_level: foundational
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: python_py_02
+    path: skills/python/concepts/modules/py_02.md
+    topics: ["Data Structures", "module lesson"]
+    skills: [python]
+    modules: [py_02]
+    knowledge_level: foundational
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: python_py_03
+    path: skills/python/concepts/modules/py_03.md
+    topics: ["NumPy", "module lesson"]
+    skills: [python]
+    modules: [py_03]
+    knowledge_level: foundational
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: python_py_04
+    path: skills/python/concepts/modules/py_04.md
+    topics: ["Pandas Fundamentals", "module lesson"]
+    skills: [python]
+    modules: [py_04]
+    knowledge_level: intermediate
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: python_py_05
+    path: skills/python/concepts/modules/py_05.md
+    topics: ["Data Cleaning", "module lesson"]
+    skills: [python]
+    modules: [py_05]
+    knowledge_level: intermediate
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: python_py_06
+    path: skills/python/concepts/modules/py_06.md
+    topics: ["Data Transformation", "module lesson"]
+    skills: [python]
+    modules: [py_06]
+    knowledge_level: intermediate
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: python_py_07
+    path: skills/python/concepts/modules/py_07.md
+    topics: ["Exploratory Data Analysis", "module lesson"]
+    skills: [python]
+    modules: [py_07]
+    knowledge_level: intermediate
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: python_py_08
+    path: skills/python/concepts/modules/py_08.md
+    topics: ["Data Visualization", "module lesson"]
+    skills: [python]
+    modules: [py_08]
+    knowledge_level: advanced
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: python_py_09
+    path: skills/python/concepts/modules/py_09.md
+    topics: ["Reusable Analytics Workflows", "module lesson"]
+    skills: [python]
+    modules: [py_09]
+    knowledge_level: advanced
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: python_py_10
+    path: skills/python/concepts/modules/py_10.md
+    topics: ["Python Analytics Projects", "module lesson"]
+    skills: [python]
+    modules: [py_10]
+    knowledge_level: professional
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: power_bi_pbi_01
+    path: skills/power_bi/concepts/modules/pbi_01.md
+    topics: ["BI Fundamentals", "module lesson"]
+    skills: [power_bi]
+    modules: [pbi_01]
+    knowledge_level: foundational
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: power_bi_pbi_02
+    path: skills/power_bi/concepts/modules/pbi_02.md
+    topics: ["Data Connection", "module lesson"]
+    skills: [power_bi]
+    modules: [pbi_02]
+    knowledge_level: foundational
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: power_bi_pbi_03
+    path: skills/power_bi/concepts/modules/pbi_03.md
+    topics: ["Power Query", "module lesson"]
+    skills: [power_bi]
+    modules: [pbi_03]
+    knowledge_level: foundational
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: power_bi_pbi_04
+    path: skills/power_bi/concepts/modules/pbi_04.md
+    topics: ["Data Modeling", "module lesson"]
+    skills: [power_bi]
+    modules: [pbi_04]
+    knowledge_level: intermediate
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: power_bi_pbi_05
+    path: skills/power_bi/concepts/modules/pbi_05.md
+    topics: ["DAX Fundamentals", "module lesson"]
+    skills: [power_bi]
+    modules: [pbi_05]
+    knowledge_level: intermediate
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: power_bi_pbi_06
+    path: skills/power_bi/concepts/modules/pbi_06.md
+    topics: ["DAX Advanced", "module lesson"]
+    skills: [power_bi]
+    modules: [pbi_06]
+    knowledge_level: intermediate
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: power_bi_pbi_07
+    path: skills/power_bi/concepts/modules/pbi_07.md
+    topics: ["Dashboard Design", "module lesson"]
+    skills: [power_bi]
+    modules: [pbi_07]
+    knowledge_level: intermediate
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: power_bi_pbi_08
+    path: skills/power_bi/concepts/modules/pbi_08.md
+    topics: ["Business Storytelling", "module lesson"]
+    skills: [power_bi]
+    modules: [pbi_08]
+    knowledge_level: professional
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: power_bi_pbi_09
+    path: skills/power_bi/concepts/modules/pbi_09.md
+    topics: ["Performance and Governance", "module lesson"]
+    skills: [power_bi]
+    modules: [pbi_09]
+    knowledge_level: advanced
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: power_bi_pbi_10
+    path: skills/power_bi/concepts/modules/pbi_10.md
+    topics: ["Power BI Projects", "module lesson"]
+    skills: [power_bi]
+    modules: [pbi_10]
+    knowledge_level: professional
+    related_documents: [knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md, knowledge_base/best_practices/analytics_practices.md]
+  - id: business_metrics_kpis
+    path: knowledge_base/business_analytics/business_metrics_kpis.md
+    topics: ["Business Metrics và KPIs", "business analytics"]
+    skills: [sql, python, power_bi]
+    modules: []
+    knowledge_level: intermediate
+    related_documents: [knowledge_base/glossary/analytics_glossary.md]
+  - id: revenue_profit
+    path: knowledge_base/business_analytics/revenue_profit.md
+    topics: ["Revenue và Profit Analysis", "business analytics"]
+    skills: [sql, python, power_bi]
+    modules: []
+    knowledge_level: intermediate
+    related_documents: [knowledge_base/glossary/analytics_glossary.md]
+  - id: sales_performance
+    path: knowledge_base/business_analytics/sales_performance.md
+    topics: ["Sales Performance", "business analytics"]
+    skills: [sql, python, power_bi]
+    modules: []
+    knowledge_level: intermediate
+    related_documents: [knowledge_base/glossary/analytics_glossary.md]
+  - id: customer_segmentation
+    path: knowledge_base/business_analytics/customer_segmentation.md
+    topics: ["Customer Segmentation", "business analytics"]
+    skills: [sql, python, power_bi]
+    modules: []
+    knowledge_level: intermediate
+    related_documents: [knowledge_base/glossary/analytics_glossary.md]
+  - id: retention_churn
+    path: knowledge_base/business_analytics/retention_churn.md
+    topics: ["Customer Retention và Churn", "business analytics"]
+    skills: [sql, python, power_bi]
+    modules: []
+    knowledge_level: intermediate
+    related_documents: [knowledge_base/glossary/analytics_glossary.md]
+  - id: marketing_analytics
+    path: knowledge_base/business_analytics/marketing_analytics.md
+    topics: ["Marketing Analytics", "business analytics"]
+    skills: [sql, python, power_bi]
+    modules: []
+    knowledge_level: intermediate
+    related_documents: [knowledge_base/glossary/analytics_glossary.md]
+  - id: ecommerce_analytics
+    path: knowledge_base/business_analytics/ecommerce_analytics.md
+    topics: ["E-commerce Analytics", "business analytics"]
+    skills: [sql, python, power_bi]
+    modules: []
+    knowledge_level: intermediate
+    related_documents: [knowledge_base/glossary/analytics_glossary.md]
+  - id: operational_analytics
+    path: knowledge_base/business_analytics/operational_analytics.md
+    topics: ["Operational Analytics", "business analytics"]
+    skills: [sql, python, power_bi]
+    modules: []
+    knowledge_level: intermediate
+    related_documents: [knowledge_base/glossary/analytics_glossary.md]
+  - id: financial_performance
+    path: knowledge_base/business_analytics/financial_performance.md
+    topics: ["Financial Performance", "business analytics"]
+    skills: [sql, python, power_bi]
+    modules: []
+    knowledge_level: intermediate
+    related_documents: [knowledge_base/glossary/analytics_glossary.md]
+  - id: data_quality_governance
+    path: knowledge_base/business_analytics/data_quality_governance.md
+    topics: ["Data Quality và Data Governance", "business analytics"]
+    skills: [sql, python, power_bi]
+    modules: []
+    knowledge_level: intermediate
+    related_documents: [knowledge_base/glossary/analytics_glossary.md]
+  - id: grain_and_aggregation
+    path: knowledge_base/data_analytics_fundamentals/grain_and_aggregation.md
+    topics: ["Grain and aggregation"]
+    skills: [sql, python, power_bi]
+    modules: []
+    knowledge_level: foundational
+    related_documents: [knowledge_base/best_practices/analytics_practices.md]
+  - id: analysis_workflow
+    path: knowledge_base/data_analytics_fundamentals/analysis_workflow.md
+    topics: ["Analysis workflow"]
+    skills: [sql, python, power_bi]
+    modules: []
+    knowledge_level: foundational
+    related_documents: [knowledge_base/best_practices/analytics_practices.md]
+  - id: analytics_glossary
+    path: knowledge_base/glossary/analytics_glossary.md
+    topics: ["terminology"]
+    skills: [sql, python, power_bi]
+    modules: []
+    knowledge_level: foundational
+    related_documents: []
+  - id: analytics_practices
+    path: knowledge_base/best_practices/analytics_practices.md
+    topics: ["quality", "reproducibility"]
+    skills: [sql, python, power_bi]
+    modules: []
+    knowledge_level: all
+    related_documents: []
+  - id: ecommerce_sales_analytics
+    path: knowledge_base/case_studies/ecommerce_sales_analytics.md
+    topics: ["integrated case study"]
+    skills: [sql, python, power_bi]
+    modules: []
+    knowledge_level: professional
+    related_documents: [knowledge_base/data_dictionary/ecommerce_data_dictionary.md]
+  - id: customer_retention_analytics
+    path: knowledge_base/case_studies/customer_retention_analytics.md
+    topics: ["integrated case study"]
+    skills: [sql, python, power_bi]
+    modules: []
+    knowledge_level: professional
+    related_documents: [knowledge_base/data_dictionary/ecommerce_data_dictionary.md]
+  - id: business_performance_analytics
+    path: knowledge_base/case_studies/business_performance_analytics.md
+    topics: ["integrated case study"]
+    skills: [sql, python, power_bi]
+    modules: []
+    knowledge_level: professional
+    related_documents: [knowledge_base/data_dictionary/ecommerce_data_dictionary.md]
+  - id: ecommerce_data_dictionary
+    path: knowledge_base/data_dictionary/ecommerce_data_dictionary.md
+    topics: ["synthetic dataset", "data dictionary"]
+    skills: [sql, python, power_bi]
+    modules: []
+    knowledge_level: foundational
+    related_documents: [knowledge_base/datasets/customers.csv, knowledge_base/datasets/orders.csv, knowledge_base/datasets/order_items.csv, knowledge_base/datasets/products.csv, knowledge_base/datasets/marketing_spend.csv]
+  - id: program_curriculum_map
+    path: knowledge_base/program_curriculum_map.md
+    topics: ["full curriculum", "module routing", "functions", "SQL", "Python", "Power BI"]
+    skills: [sql, python, power_bi]
+    modules: []
+    knowledge_level: all
+    related_documents: [skills/sql/curriculum/module_catalog.yaml, skills/python/curriculum/module_catalog.yaml, skills/power_bi/curriculum/module_catalog.yaml]
